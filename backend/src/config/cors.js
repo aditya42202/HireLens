@@ -6,7 +6,7 @@
  * Production frontend
  */
 const DEFAULT_ORIGINS = [
-  'https://interview-hub-1.vercel.app',
+  'https://hire-lens-pi-lime.vercel.app',
 
   // Local development
   'http://localhost:3000',
@@ -34,7 +34,7 @@ const getAllowedOrigins = () => {
    * Render Environment Variable:
    *
    * ALLOWED_ORIGINS=
-   * https://interview-hub-1.vercel.app,http://localhost:3000
+   * https://hire-lens-pi-lime.vercel.app,http://localhost:3000
    */
 
   if (process.env.ALLOWED_ORIGINS) {

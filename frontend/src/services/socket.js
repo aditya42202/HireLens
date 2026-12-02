@@ -3,7 +3,7 @@ import io from 'socket.io-client';
 const runtimeEnv = typeof window !== 'undefined'
   ? { ...(process.env || {}), ...(window.__ENV__ || {}) }
   : { ...(process.env || {}) };
-export const SOCKET_URL = runtimeEnv.REACT_APP_SOCKET_URL || runtimeEnv.SOCKET_URL || 'https://hirelens-lq3c.onrender.com';
+export const SOCKET_URL = runtimeEnv.REACT_APP_SOCKET_URL || runtimeEnv.SOCKET_URL || 'https://hirelens-bl6g.onrender.com';
 
 let socket = null;
 

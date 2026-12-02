@@ -31,7 +31,7 @@ const setupSocket = (server) => {
     /*
      * Socket.IO endpoint:
      *
-     * https://hirelens-lq3c.onrender.com/socket.io/
+     * https://hirelens-bl6g.onrender.com/socket.io/
      */
     path: '/socket.io/',
 

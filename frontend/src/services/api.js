@@ -3,7 +3,7 @@ import axios from 'axios';
 const runtimeEnv = typeof window !== 'undefined'
   ? { ...(process.env || {}), ...(window.__ENV__ || {}) }
   : { ...(process.env || {}) };
-const API_URL = runtimeEnv.REACT_APP_API_URL || runtimeEnv.API_URL || 'https://hirelens-lq3c.onrender.com/api';
+const API_URL = runtimeEnv.REACT_APP_API_URL || runtimeEnv.API_URL || 'https://hirelens-bl6g.onrender.com/api';
 
 const api = axios.create({
   baseURL: API_URL,

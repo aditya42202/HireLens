@@ -16,9 +16,9 @@ services:
       - key: JWT_REFRESH_SECRET
         generateValue: true
       - key: FRONTEND_URL
-        value: https://your-frontend-url.vercel.app
+        value: https://hire-lens-pi-lime.vercel.app
       - key: ALLOWED_ORIGINS
-        value: https://your-frontend-url.vercel.app
+        value: https://hire-lens-pi-lime.vercel.app
       - key: MONGODB_URI
         sync: false
       - key: EMAIL_SERVICE

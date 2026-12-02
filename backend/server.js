@@ -300,7 +300,7 @@ const startServer = async () => {
       console.log(
         `Frontend: ${
           process.env.FRONTEND_URL ||
-          'https://interview-hub-1.vercel.app'
+          'https://hire-lens-pi-lime.vercel.app'
         }`
       );
       console.log('Socket.IO: /socket.io/');

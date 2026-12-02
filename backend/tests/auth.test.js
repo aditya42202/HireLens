@@ -9,6 +9,18 @@ describe('Auth API', () => {
     expect(response.body.success).toBe(true);
   });
 
+  test('allows signup preflight from the deployed frontend', async () => {
+    const response = await request(app)
+      .options('/api/auth/signup')
+      .set('Origin', 'https://hire-lens-pi-lime.vercel.app')
+      .set('Access-Control-Request-Method', 'POST')
+      .set('Access-Control-Request-Headers', 'content-type');
+
+    expect(response.status).toBe(204);
+    expect(response.headers['access-control-allow-origin'])
+      .toBe('https://hire-lens-pi-lime.vercel.app');
+  });
+
   test('signup validation rejects short password', async () => {
     const response = await request(app)
       .post('/api/auth/signup')

@@ -957,7 +957,7 @@ exports.forgotPassword = async (
 
     const frontendUrl =
       process.env.FRONTEND_URL ||
-      'http://localhost:3000';
+      'https://hire-lens-pi-lime.vercel.app';
 
     await sendEmail({
       email: user.email,

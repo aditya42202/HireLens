@@ -18,8 +18,8 @@ JWT_SECRET=your_production_secret
 JWT_REFRESH_SECRET=your_production_refresh_secret
 JWT_EXPIRE=30m
 JWT_REFRESH_EXPIRE=30d
-FRONTEND_URL=https://your-frontend-url.vercel.app
-ALLOWED_ORIGINS=https://your-frontend-url.vercel.app
+FRONTEND_URL=https://hire-lens-pi-lime.vercel.app
+ALLOWED_ORIGINS=https://hire-lens-pi-lime.vercel.app
 EMAIL_SERVICE=gmail
 EMAIL_HOST=smtp.gmail.com
 EMAIL_PORT=587
@@ -31,7 +31,7 @@ REDIS_URL=your_hosted_redis_url
 Render provides `PORT` automatically. Deploy and verify:
 
 ```text
-https://your-backend-url.onrender.com/api/health
+https://hirelens-bl6g.onrender.com/api/health
 ```
 
 ## 3. Deploy the frontend on Vercel
@@ -42,14 +42,14 @@ https://your-backend-url.onrender.com/api/health
 4. Add these Vercel environment variables:
 
 ```text
-REACT_APP_API_URL=https://your-backend-url.onrender.com/api
-REACT_APP_SOCKET_URL=https://your-backend-url.onrender.com
+REACT_APP_API_URL=https://hirelens-bl6g.onrender.com/api
+REACT_APP_SOCKET_URL=https://hirelens-bl6g.onrender.com
 ```
 
 5. Deploy the frontend.
 
 ## 4. Connect both services
 
-After Vercel gives you the production URL, update `FRONTEND_URL` and `ALLOWED_ORIGINS` in Render to that exact URL without a trailing slash, then redeploy the backend.
+The production frontend URL is `https://hire-lens-pi-lime.vercel.app`. Ensure Render's `FRONTEND_URL` and `ALLOWED_ORIGINS` match it exactly without a trailing slash, then redeploy the backend.
 
 Do not commit real secrets or app passwords. Keep them only in Render's environment variables and use placeholders in `backend/.env.example`.
