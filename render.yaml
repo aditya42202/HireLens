@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: interview-platform-backend
+    name: hirelens-bl6g
     env: node
     plan: free
     rootDir: backend
